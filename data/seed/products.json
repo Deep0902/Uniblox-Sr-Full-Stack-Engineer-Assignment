@@ -1,0 +1,8 @@
+[
+  { "id": "prod_001", "name": "Classic Tee", "priceCents": 2500, "stock": 50 },
+  { "id": "prod_002", "name": "Canvas Tote", "priceCents": 1800, "stock": 30 },
+  { "id": "prod_003", "name": "Enamel Mug", "priceCents": 1299, "stock": 2 },
+  { "id": "prod_004", "name": "Steel Water Bottle", "priceCents": 3499, "stock": 15 },
+  { "id": "prod_005", "name": "Wool Beanie", "priceCents": 1999, "stock": 0 },
+  { "id": "prod_006", "name": "Desk Notebook", "priceCents": 899, "stock": 100 }
+]
